@@ -1,0 +1,14 @@
+.env
+sessions/
+backups/
+__pycache__/
+*.session
+*.session-journal
+*.pyc
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
