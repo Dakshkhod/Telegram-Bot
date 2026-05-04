@@ -640,9 +640,9 @@ def setup_and_run(app: Client):
             me = await app.get_me()
             name = me.first_name or "User"
             await app.send_message("me", f"🤖 **Bot started!**\n\nHello {name}, I'm ready.\nSend /help to see available commands.")
-            print(f"✓ Bot running as {name} (@{me.username or me.id})")
-            print(f"  Send /help in Saved Messages to get started.")
-            print(f"  Press Ctrl+C to stop.\n")
+            print(f"[OK] Bot running as {name} (@{me.username or me.id})")
+            print("  Send /help in Saved Messages to get started.")
+            print("  Press Ctrl+C to stop.\n")
             await idle()
 
     app.run(_main())
